@@ -1,0 +1,24 @@
+[
+    {
+            "numer": "1",
+            "tresc": "ktora litera jest pierwsza w alfabecie",
+            "odpowiedzi": [
+                "k",
+                "l",
+                "j",
+                "h"
+            ],
+            "poprawna": 3
+    },
+    {
+            "numer": "2",
+            "tresc": "Stolica Sri Lanki",
+            "odpowiedzi": [
+                "Bandar Seri Begawan",
+                "Sri Dźajawardanapura Kotte",
+                "Wientian",
+                "Phnom Penh"
+            ],
+            "poprawna": 1
+    }
+]    
